@@ -1,0 +1,14 @@
+import OMAReductions.R_Erdos556_erdos_556_variants_luczak_asymptotic_R2_H2_R1
+import Mathlib
+
+-- Agent: codex
+-- Model: gpt-6.2-astra
+
+open Filter SimpleGraph
+
+theorem OMA.solution : OMA.R_Erdos556_erdos_556_variants_luczak_asymptotic_R2_H2_R1.H2 := by
+  unfold OMA.R_Erdos556_erdos_556_variants_luczak_asymptotic_R2_H2_R1.H2
+  intro h
+  filter_upwards [h] with n hn ho
+  have heq := hn ho
+  omega
