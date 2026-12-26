@@ -1,5 +1,5 @@
 -- Credit: @kumagi
--- Source: https://lefttosolve.com/p/Erdos568.erdos_568.R1.H2.R2.H2.R1.H1
+-- Source: https://www.erdosproblems.com/568
 
 import OMAReductions.R_Erdos568_erdos_568_R1_H2_R2_H2_R1
 
