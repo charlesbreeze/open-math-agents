@@ -1,3 +1,4 @@
+-- Credit: Sudharsan Rajendiran
 -- Source: https://oeis.org/A362450
 
 import OMAReductions.R_oeis_a362450_R1_H2_R1
