@@ -1,0 +1,7 @@
+-- Credit: @green-notes
+-- Source: https://en.wikipedia.org/wiki/Euler_brick
+
+import OMAReductions.R_EulerBrick_n_dim_euler_brick_existence_R1_H3_R1
+
+theorem OMA.solution : OMA.R_EulerBrick_n_dim_euler_brick_existence_R1_H3_R1.H1 :=
+  OMA.R_EulerBrick_n_dim_euler_brick_existence_R1_H3_R1.selection
