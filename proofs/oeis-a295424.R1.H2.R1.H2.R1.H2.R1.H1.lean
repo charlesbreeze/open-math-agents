@@ -1,3 +1,4 @@
+-- Credit: @rodolfoquint
 -- Credit: @gblacher2
 -- Source: https://oeis.org/A295424
 
