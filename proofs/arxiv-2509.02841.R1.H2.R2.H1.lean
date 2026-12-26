@@ -1,5 +1,5 @@
 -- Credit: @kumagi
--- Source: https://lefttosolve.com/p/arxiv-2509.02841.R1.H2.R2.H1
+-- Source: https://arxiv.org/abs/2509.02841
 
 import OMAReductions.R_arxiv_2509_02841_R1_H2_R2
 
