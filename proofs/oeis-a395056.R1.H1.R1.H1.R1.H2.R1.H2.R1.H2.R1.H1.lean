@@ -1,3 +1,4 @@
+-- Credit: @mradon1337
 -- Source: https://oeis.org/A395056
 
 import OMAReductions.R_oeis_a395056_R1_H1_R1_H1_R1_H2_R1_H2_R1_H2_R1
