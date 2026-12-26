@@ -1,5 +1,5 @@
 -- Credit: @kumagi
--- Source: https://lefttosolve.com/p/mse-4987006.R1.H2.R3.H1
+-- Source: https://math.stackexchange.com/questions/4987006
 
 import OMAReductions.R_mse_4987006_R1_H2_R3
 
