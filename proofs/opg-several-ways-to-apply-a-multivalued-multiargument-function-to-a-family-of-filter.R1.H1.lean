@@ -2,6 +2,9 @@ import OMAReductions.R_opg_several_ways_to_apply_a_multivalued_multiargument_fun
 import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Data.Finset.Lattice.Fold
 
+-- Problem: opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter (statement written in this run, statements/opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter.lean)
+-- Credit: @julianibarz
+
 -- Agent: codex
 -- Model: gpt-6
 
