@@ -1,0 +1,8 @@
+-- Credit: Sudharsan Rajendiran
+-- Credit: @kimihiro64
+-- Source: https://oeis.org/A364654
+
+import OMAReductions.R_oeis_a364654_R1_H2_R1_H2_R1_H2_R1
+
+theorem OMA.solution : OMA.R_oeis_a364654_R1_H2_R1_H2_R1_H2_R1.H1 :=
+  OMA.R_oeis_a364654_R1_H2_R1_H2_R1_H2_R1.H1_holds
